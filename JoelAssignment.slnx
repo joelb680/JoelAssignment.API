@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="JoelAssignment.API/JoelAssignment.API.csproj" />
+  <Project Path="JoelAssignment.Database/JoelAssignment.Database.csproj" />
+  <Project Path="JoelAssignment.DTO/JoelAssignment.DTO.csproj" />
+</Solution>

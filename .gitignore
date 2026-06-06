@@ -1,0 +1,17 @@
+
+**/.env
+*.env
+
+**/node_modules/
+
+**/bin/
+**/obj/
+
+*.db
+*.db-shm
+*.db-wal
+
+.vs/
+*.user
+
+*.log
